@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<title>よなみ ― いびきの記録と眠りの音</title>
+<meta name="description" content="買い切り・サブスクなし・広告なし・通信なし。寝ている間のいびきを記録して、朝は光の帯でひと目で振り返る iPhone アプリ。">
+<style>
+  :root { color-scheme: dark; --bg:#090f23; --bg2:#111936; --text:#edf2ff; --sub:#adb8d6; --dim:#8791b3; --cyan:#8ce8f2; --lav:#bfb0ff; --line:rgba(255,255,255,.12); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+         font-size: 17px; line-height: 1.9; color: var(--text);
+         background: radial-gradient(1200px 700px at 85% -10%, rgba(191,176,255,.16), transparent 60%),
+                     radial-gradient(900px 600px at 0% 110%, rgba(140,232,242,.08), transparent 60%), var(--bg); background-attachment: fixed; min-height: 100vh; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 24px 22px 56px; }
+  header.site { display:flex; align-items:center; gap:12px; padding: 8px 0 20px; border-bottom: 1px solid var(--line); }
+  header.site img { width: 44px; height: 44px; border-radius: 10px; }
+  header.site a { color: var(--text); text-decoration: none; font-weight: 600; letter-spacing: .04em; }
+  h1 { font-size: 1.7rem; line-height: 1.45; margin: 1.2em 0 .3em; font-weight: 600; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 .6em; padding-bottom: .3em; border-bottom: 1px solid var(--line); font-weight: 600; }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .2em; color: var(--lav); font-weight: 600; }
+  p, li { color: var(--text); } small, .date { color: var(--sub); }
+  a { color: var(--cyan); }
+  ul, ol { padding-left: 1.4em; }
+  .note, .contact { background: var(--bg2); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; } td, th { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; } th { color: var(--sub); font-weight: 600; }
+  footer.site { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--dim); }
+  footer.site a { margin-right: 1.2em; }
+</style>
+<style>
+  .hero { text-align:center; padding: 40px 0 8px; }
+  .hero img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 0 60px rgba(191,176,255,.35); }
+  .hero h1 { font-size: 1.9rem; margin: .7em 0 .2em; }
+  .hero .lead { color: var(--sub); font-size: 1.05rem; margin: 0; }
+  .badges { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin: 22px 0 6px; padding:0; list-style:none; }
+  .badges li { border:1px solid rgba(191,176,255,.45); color: var(--lav); border-radius: 999px; padding: 2px 14px; font-size: .92rem; }
+  .feat { display:grid; gap:14px; margin: 0; padding: 0; list-style: none; }
+  .feat li { background: var(--bg2); border:1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
+  .feat b { display:block; color: var(--cyan); font-weight:600; margin-bottom: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><img src="icon.png" alt=""><a href="index.html">よなみ ― いびきの記録と眠りの音</a></header>
+<section class="hero">
+  <img src="icon.png" alt="よなみのアイコン（三日月と寝息の波形）">
+  <h1>よなみ</h1>
+  <p class="lead">いびきの記録と眠りの音</p>
+  <ul class="badges"><li>買い切り</li><li>サブスクなし</li><li>広告なし</li><li>通信なし</li></ul>
+</section>
+
+<p>一度買えば、ずっと使えます。録音は、あなたの iPhone の中だけに残ります。<br>
+寝ている間のいびきを記録して、朝は光の帯でひと目で振り返る。眠る前は、やさしい音と呼吸ガイドでリラックス。</p>
+
+<h2>安心して使えるように</h2>
+<ul>
+  <li>買い切り：月ごとの支払いはありません</li>
+  <li>広告なし</li>
+  <li>通信なし：録音も記録も、外へ送りません</li>
+  <li>アカウント登録なし：開いてすぐ使えます</li>
+  <li>古い録音は、決めた日数で自動で消えます（1〜60日）</li>
+</ul>
+
+<h2>できること</h2>
+<ul class="feat">
+  <li><b>光る波形</b>まわりの音に合わせて、ホーム画面の光の波形がゆっくり動きます。暗い部屋でもまぶしくない、夜の色で作りました。</li>
+  <li><b>いびきの印と、朝の光の帯</b>枕元に置いて「ねむりモード」を押すだけ。いびきらしい音があった時刻に印を付け、寝返りも数えます。朝は、一晩が一本の光の帯になって、いつ・どのくらいだったかがひと目で分かります。印の所の音だけを、続けて聞き返せます。</li>
+  <li><b>眠る音と音楽</b>雨・波・焚き火・ホワイトノイズ・ブラウンノイズ。音楽は「夜のオーロラ」「深い海」「月あかり」。どれもアプリの中で作った音なので、通信なしで流れます。タイマーで自動で止まります。</li>
+  <li><b>呼吸ガイド</b>光の輪に合わせて、ゆっくり呼吸。「4秒吸う・7秒止める・8秒吐く」と「4秒吸う・6秒吐く」から選べます。</li>
+  <li><b>無音を自動で削除して、軽い</b>静かな所の録音を自動で取りのぞきます（設定で切ることもできます）。一晩録っても、iPhone の空きを圧迫しにくい作りです。</li>
+</ul>
+
+<h2>使い方</h2>
+<ol>
+  <li>iPhone を充電につなぎ、枕元（顔から30〜50cmほど）に画面を上にして置きます</li>
+  <li>好みで、眠る音・音楽・呼吸ガイドを選びます</li>
+  <li>「ねむりモード」を押して、おやすみなさい</li>
+  <li>朝、画面を長押しして終えると、夜の記録が見られます</li>
+</ol>
+
+<h2>ご注意</h2>
+<ul>
+  <li>このアプリは毎晩の記録とリラックスのためのものです。医療機器ではありません。体調が気になる時は、医師にご相談ください。</li>
+  <li>いびきの印は、音から判断した目安です。周りの音や置き場所によって、付き方が変わります。</li>
+  <li>一晩録音するため、充電しながらのご利用をおすすめします。</li>
+  <li>iPhone 専用です（iOS 17 以降）。</li>
+</ul>
+
+<footer class="site">
+  <nav><a href="index.html">アプリの紹介</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></nav>
+  <p>お問い合わせ：<a href="mailto:kumasw20@gmail.com">kumasw20@gmail.com</a><br>運営者：熊谷 悠汰</p>
+</footer>
+</div>
+</body>
+</html>
